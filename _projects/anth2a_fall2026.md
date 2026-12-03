@@ -68,3 +68,26 @@ The textbook, Perspectives (Second Edition), is free and open-source online. You
 
 - This week we reviewed the midterm through a game of Jeopardy. Congratulations to uhhh I forgot the team names whoops, anyways the slides from today are <a href="/assets/pdf/eric_gu_ta_anth2a_midterm_jeapordy.pdf" download="eric_gu_ta_anth2a_midterm_jeapordy.pdf">here</a>!
 - Good luck next week! Remember to show up with a charged computer with lockdown browser ready to go!
+
+##### Week 5
+
+- Good luck on the midterms!
+
+##### Week 6
+
+- This week we reviewed the midterms.
+
+##### Week 7
+
+- This week we talked about the big approach and concepts to the second half of the quarter, focusing on power. Slides from today are <a href="/assets/pdf/gu_eric_anth2a_ta_week3_power.pdf" download="gu_eric_anth2a_ta_week3_power.pdf">here<a/>!
+
+##### Week 8
+
+- No TA section today due to Veteran's Day.
+
+##### Week 9
+
+- Optional section due to Thanksgiving. We discussed in class about the final; no slides were used.
+
+##### Week 10
+The Jeopardy game we used in class to day was made by Kristen. I will share everyone the link to it on Canvas. Good luck on the final!
